@@ -25,5 +25,3 @@ using HTML, CSS, and Flexbox.
 ## Credits
 - Design and layout brief: The Odin Project
 - Font: Roboto (Google Fonts)
-- AI assistance: the code was drafted with Claude (Anthropic) and then reviewed,
-  tested, and explained by the author.
