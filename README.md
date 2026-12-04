@@ -1,7 +1,7 @@
 # Landing Page (The Odin Project, Foundations)
 
 ITE 10 Practical Exercise 6: CSS and Responsive Web Design
-Author: Sajedh Boy Ocson (EMGW1)
+Author: Sajedh Boy H. Ocson (EMGW1)
 
 A responsive and accessible landing page built from The Odin Project's
 [Landing Page](https://www.theodinproject.com/lessons/foundations-landing-page) design,
