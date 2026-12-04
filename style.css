@@ -1,0 +1,351 @@
+/* ---------- Design tokens ---------- */
+:root {
+  --dark: #1F2937;
+  --light-text: #F9FAF8;
+  --muted-text: #E5E7EB;
+  --blue: #3882F6;       /* original design blue (decorative use) */
+  --blue-accessible: #2563EB; /* darker blue: 5.2:1 contrast with white text */
+  --quote-bg: #E5E7EB;
+  --page-bg: #FFFFFF;
+  --placeholder: #9CA3AF;
+}
+
+/* ---------- Reset and base ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Roboto, system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  line-height: 1.5;
+  color: var(--dark);
+  background-color: var(--page-bg);
+}
+
+h1, h2, h3, p, ul, figure, blockquote {
+  margin: 0;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: inherit;
+}
+
+/* Visible keyboard focus for every interactive element */
+a:focus-visible {
+  outline: 3px solid #FBBF24;
+  outline-offset: 3px;
+}
+
+/* Skip link: hidden until focused by keyboard */
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  padding: 0.5rem 1rem;
+  background: var(--light-text);
+  color: var(--dark);
+  font-weight: 700;
+  z-index: 10;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Shared content wrapper */
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ---------- Header ---------- */
+.site-header {
+  background-color: var(--dark);
+  padding: 16px 0;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--light-text);
+}
+
+.nav-list {
+  display: flex;
+  gap: 32px;
+}
+
+.nav-list a {
+  font-size: 18px;
+  color: var(--muted-text);
+  text-decoration: none;
+}
+
+.nav-list a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  background-color: var(--dark);
+  padding: 64px 0 96px;
+}
+
+.hero-inner {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+
+.hero-text {
+  flex: 1 1 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  line-height: 1.15;
+  font-weight: 900;
+  color: var(--light-text);
+}
+
+.hero p {
+  font-size: 18px;
+  color: var(--muted-text);
+}
+
+.hero-image {
+  flex: 1 1 50%;
+  min-height: 260px;
+  border-radius: 8px;
+  background-color: var(--placeholder);
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  background-color: var(--blue-accessible);
+  color: #FFFFFF;
+  font-size: 18px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background-color: #1D4ED8;
+}
+
+/* ---------- Info section ---------- */
+.info {
+  padding: 72px 0;
+}
+
+.info h2 {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 900;
+  color: var(--dark);
+  margin-bottom: 48px;
+}
+
+.card-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+}
+
+.card {
+  flex: 1 1 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.card-image {
+  height: 160px;
+  border-radius: 8px;
+  border: 3px solid var(--blue);
+  background-color: var(--placeholder);
+}
+
+.card h3 {
+  font-size: 20px;
+}
+
+/* ---------- Quote ---------- */
+.quote {
+  background-color: var(--quote-bg);
+  padding: 80px 0;
+  text-align: center;
+}
+
+.quote blockquote p {
+  font-size: 36px;
+  font-weight: 300;
+  font-style: italic;
+  line-height: 1.3;
+  color: var(--dark);
+}
+
+.quote figcaption {
+  margin-top: 16px;
+  font-size: 20px;
+  font-weight: 700;
+  text-align: right;
+}
+
+/* ---------- Call to action ---------- */
+.cta {
+  background-color: var(--blue-accessible);
+  color: #FFFFFF;
+  padding: 72px 0;
+}
+
+.cta-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+}
+
+.cta h2 {
+  font-size: 32px;
+  font-weight: 900;
+}
+
+.cta p {
+  font-size: 18px;
+}
+
+.cta .btn {
+  background-color: transparent;
+  border-color: #FFFFFF;
+}
+
+.cta .btn:hover {
+  background-color: #FFFFFF;
+  color: var(--blue-accessible);
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  background-color: var(--dark);
+  color: var(--muted-text);
+  padding: 24px 0;
+  text-align: center;
+}
+
+/* ---------- Responsive: tablets ---------- */
+@media (max-width: 900px) {
+  .hero h1 {
+    font-size: 40px;
+  }
+
+  .quote blockquote p {
+    font-size: 30px;
+  }
+}
+
+/* ---------- Responsive: phones ---------- */
+@media (max-width: 640px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-list {
+    flex-wrap: wrap;
+    gap: 8px 20px;
+  }
+
+  .hero {
+    padding: 40px 0 56px;
+  }
+
+  .hero-inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 32px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .hero-image {
+    min-height: 200px;
+  }
+
+  .info {
+    padding: 48px 0;
+  }
+
+  .info h2 {
+    font-size: 28px;
+    margin-bottom: 32px;
+  }
+
+  .card {
+    flex-basis: 100%;
+  }
+
+  .quote {
+    padding: 48px 0;
+  }
+
+  .quote blockquote p {
+    font-size: 24px;
+  }
+
+  .quote figcaption {
+    text-align: center;
+  }
+
+  .cta {
+    padding: 48px 0;
+  }
+
+  .cta-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cta h2 {
+    font-size: 26px;
+  }
+}
+
+/* Respect users who prefer less motion (no animations are used, kept as a safeguard) */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}
